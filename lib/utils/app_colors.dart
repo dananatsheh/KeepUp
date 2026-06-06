@@ -11,4 +11,5 @@ class AppColors {
   static const Color textSecondary = Color(0xFF707070);
   static const Color divider = Color(0xFF2A2A2A);
   static const Color gridLine = Color(0xFF1E1E1E);
+  static const Color warning = Color(0xFF707072);
 }
