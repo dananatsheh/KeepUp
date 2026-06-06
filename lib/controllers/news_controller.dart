@@ -207,7 +207,7 @@ class NewsController {
       content: 'Early experiments applying quantum computing to supply chain optimization problems are showing remarkable results. Problems that would take classical computers days to solve are being resolved in minutes using quantum algorithms. One retail giant tested a quantum optimization system for their distribution network and found routing solutions that reduced total shipping distance by 18% compared to their existing system. While full-scale quantum computers are still years away from commercial availability, hybrid classical-quantum approaches are already delivering practical benefits.',
       imageUrl: 'https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800',
       communityId: 'industrial',
-      date: 'May 9, 2026',
+      date: 'May 8, 2026',
       isTrending: false,
     ),
 
